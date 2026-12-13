@@ -3,9 +3,13 @@
 
 PowerLaunch (the double-tap-power forwarder, installed as "Power
 Tap") left the monorepo for this single public repo, carrying its
-development history. No app-behavior change in this release: the
-applicationId (dev.connor.powerlaunch), the signing key, and the
-on-device target setting all carry over, so installing this release
-over the deployed one is an ordinary update. Releases continue the
-existing version line. Older releases (v1 through v3) predate this
-changelog and are listed on the Releases page only.
+development history. No app-behavior change: the applicationId
+(dev.connor.powerlaunch), the signing certificate, and the on-device
+target setting all behave exactly as before.
+
+Releases in this repo start at v1: no earlier powerlaunch build was
+ever published to the app store or to GitHub Releases, so the version
+line begins here. If a device still runs an ad-hoc pre-repo build,
+installing over it fails as a version downgrade until that build is
+uninstalled; the uninstall clears the app's private data (the chosen
+target), which is re-picked in the app in two taps.
