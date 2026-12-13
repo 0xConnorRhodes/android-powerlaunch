@@ -1,0 +1,11 @@
+* The app becomes a standalone public repo
+<2026-12-13 Sun>
+
+PowerLaunch (the double-tap-power forwarder, installed as "Power
+Tap") left the monorepo for this single public repo, carrying its
+development history. No app-behavior change in this release: the
+applicationId (dev.connor.powerlaunch), the signing key, and the
+on-device target setting all carry over, so installing this release
+over the deployed one is an ordinary update. Releases continue the
+existing version line. Older releases (v1 through v3) predate this
+changelog and are listed on the Releases page only.
