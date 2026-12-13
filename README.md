@@ -45,10 +45,13 @@ the version before each build.
    double-tap-power to launch. (You can change it any time.)
 2. Make it the default camera app. Either:
    * Settings → Apps → Default apps → **Camera app** → Power Tap, or
-   * from adb (or a root shell):
+   * from adb, on ROMs that allow manual role assignment (crDroid does;
+     stock Android may refuse with "Unknown role" and only the Settings
+     path works):
        adb shell cmd role add-holder android.app.role.CAMERA dev.connor.powerlaunch
      (If a camera is already the holder, the Settings UI path is easiest, or
-     `cmd role remove-holder android.app.role.CAMERA <old.pkg>` first.)
+     `cmd role remove-holder android.app.role.CAMERA <old.pkg>` first. Some
+     builds spell the subcommand `add-role-holder` / `remove-role-holder`.)
 3. Make sure the gesture is enabled and pointed at the camera action:
    * Settings → System → Gestures → double-tap power → choose **camera**.
    * Sanity check over adb:
