@@ -1,6 +1,8 @@
 # Build shell for this repo: JDK 17 + a composed Android SDK
 # (platform 36, build-tools 36.0.0), matching what the app builds
-# against (AGP 8.7.3, compileSdk 36). Usage:
+# against (AGP 8.7.3, compileSdk 36). Platform-tools is pinned to
+# the version this nixpkgs snapshot carries; it is adb/fastboot
+# only and plays no part in the build. Usage:
 #
 #   nix-shell --run './gradlew :app:assembleDebug'
 #
@@ -17,7 +19,7 @@ let
     };
   };
   androidComposition = pkgs.androidenv.composeAndroidPackages {
-    platformToolsVersion = "36.0.0";
+    platformToolsVersion = "37.0.1";
     buildToolsVersions = [ "36.0.0" ];
     platformVersions = [ "36" ];
     includeEmulator = false;
