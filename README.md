@@ -1,8 +1,8 @@
 # PowerLaunch (a.k.a. "Power Tap")
 
-Remap the **power-button double-tap** so that it opens any app you
-pick, on Android 16, with no framework patching needed. Verified on a
-crDroid 16 (Android 16) build.
+Remap the Android double-tap-power camera gesture to launch any app
+you pick, with no framework patching needed. Verified on Android 16
+(a crDroid 16 build).
 
 ## How it works
 
