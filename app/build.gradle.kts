@@ -15,6 +15,7 @@ val versionProps = Properties().apply {
 android {
     namespace = "dev.connor.powerlaunch"
     compileSdk = 36
+    buildToolsVersion = "36.0.0"
 
     defaultConfig {
         applicationId = "dev.connor.powerlaunch"
