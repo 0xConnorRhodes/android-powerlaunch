@@ -1,5 +1,4 @@
 * The app becomes a standalone public repo (v1)
-<2026-12-13 Sun>
 
 PowerLaunch (the double-tap-power forwarder, installed as "Power
 Tap") left the monorepo for this single public repo, carrying its
