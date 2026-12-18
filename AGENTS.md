@@ -49,7 +49,7 @@ Releases are built and published by the single general release
 script, `bin/android-release android-powerlaunch`, from the
 maintainer's central home checkout; this repo carries no release
 script. The script stamps `version.properties` and the top
-`changelog.org` entry, builds on the build host, verifies the APK's
+`CHANGELOG.org` entry, builds on the build host, verifies the APK's
 package, versionCode, and signing certificate against the deployed
 line, then ships a GitHub Release here. Install-over updates must
 keep: the applicationId, the signing certificate, and a monotonic
